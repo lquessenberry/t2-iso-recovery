@@ -1,8 +1,9 @@
 #!/bin/bash
 
 # Recovery-safe T2 ISO downloader — no heredocs, no temp files on root
+# Cache-busted version
 # Download to data volume first, then run:
-#   curl -fsSL -o iso.sh https://raw.githubusercontent.com/lquessenberry/t2-iso-recovery/main/iso-recovery.sh
+#   curl -fsSL -o iso.sh https://raw.githubusercontent.com/lquessenberry/t2-iso-recovery/main/iso-recovery.sh?v=2
 #   chmod +x iso.sh && ./iso.sh
 
 set -e
